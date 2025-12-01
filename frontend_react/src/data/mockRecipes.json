@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "title": "Lemon Herb Roasted Salmon",
+    "description": "Oven-baked salmon fillets with fresh herbs, lemon, and garlic.",
+    "summary": "Bright, flaky salmon with a citrus-herb crust.",
+    "image": "https://images.pexels.com/photos/3296273/pexels-photo-3296273.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "cookTime": 20,
+    "prepTime": 10,
+    "ingredients": [
+      "4 salmon fillets",
+      "2 tbsp olive oil",
+      "2 cloves garlic, minced",
+      "1 lemon, sliced",
+      "1 tbsp fresh dill, chopped",
+      "Salt and black pepper"
+    ],
+    "steps": [
+      "Preheat oven to 400°F (200°C). Line a baking sheet with parchment.",
+      "Place salmon fillets on the sheet, drizzle with olive oil and season with salt and pepper.",
+      "Top each fillet with minced garlic, lemon slices, and fresh dill.",
+      "Bake for 12–15 minutes, or until salmon is flaky and cooked through."
+    ],
+    "nutrition": {
+      "Calories": "360 kcal",
+      "Protein": "34 g",
+      "Carbs": "2 g",
+      "Fat": "22 g"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Creamy Mushroom Pasta",
+    "description": "Silky linguine tossed in a garlic-parmesan mushroom cream sauce.",
+    "summary": "Comforting pasta with sautéed mushrooms and rich cream.",
+    "image": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "cookTime": 25,
+    "prepTime": 15,
+    "ingredients": [
+      "12 oz linguine",
+      "2 tbsp butter",
+      "2 tbsp olive oil",
+      "3 cups cremini mushrooms, sliced",
+      "3 cloves garlic, minced",
+      "1 cup heavy cream",
+      "1/2 cup grated parmesan",
+      "Salt, pepper, and chopped parsley"
+    ],
+    "steps": [
+      "Cook linguine in salted boiling water until al dente. Reserve 1/2 cup pasta water.",
+      "In a skillet, melt butter with olive oil and sauté mushrooms until golden.",
+      "Add garlic and cook for 1 minute until fragrant.",
+      "Pour in cream, simmer gently, then stir in parmesan.",
+      "Toss cooked pasta in the sauce, using reserved pasta water to loosen if needed.",
+      "Season to taste and finish with fresh parsley."
+    ],
+    "nutrition": {
+      "Calories": "540 kcal",
+      "Protein": "18 g",
+      "Carbs": "62 g",
+      "Fat": "24 g"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Mediterranean Grain Bowl",
+    "description": "Wholesome bowl with quinoa, roasted veggies, chickpeas, and lemon-tahini dressing.",
+    "summary": "Colorful, plant-forward bowl packed with texture.",
+    "image": "https://images.pexels.com/photos/1640773/pexels-photo-1640773.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "cookTime": 30,
+    "prepTime": 20,
+    "ingredients": [
+      "1 cup quinoa, rinsed",
+      "1 can chickpeas, drained and rinsed",
+      "1 red bell pepper, chopped",
+      "1 zucchini, sliced",
+      "1 cup cherry tomatoes",
+      "2 tbsp olive oil",
+      "Salt, pepper, dried oregano",
+      "1/4 cup feta cheese, crumbled",
+      "Fresh parsley"
+    ],
+    "steps": [
+      "Cook quinoa according to package instructions and fluff with a fork.",
+      "Toss bell pepper, zucchini, and cherry tomatoes with olive oil, salt, pepper, and oregano.",
+      "Roast vegetables at 425°F (220°C) for 18–20 minutes.",
+      "Assemble bowls with quinoa, roasted vegetables, chickpeas, feta, and parsley.",
+      "Drizzle with your favorite lemon-tahini or vinaigrette dressing."
+    ],
+    "nutrition": {
+      "Calories": "480 kcal",
+      "Protein": "20 g",
+      "Carbs": "62 g",
+      "Fat": "16 g"
+    }
+  }
+]
